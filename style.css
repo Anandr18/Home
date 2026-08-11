@@ -1,0 +1,58 @@
+.img{
+    background-image: url(../images/Home\ image.jpg);
+    background-size: cover;
+    height: 100vh;
+    background-position: center;
+    background-blend-mode: lighten;
+    background-repeat: no-repeat;
+}
+
+
+.box1{
+    position: absolute;
+    bottom:-50px;
+    left: 700px;
+    width: 80vh;
+}
+
+@media (max-width:1440px) {
+    .box1{
+        position: absolute;
+        left: 500px;
+        bottom: -10px;
+    }
+    
+}
+
+
+@media (max-width:1024px) {
+    .box1{
+        position: absolute;
+        bottom:-5px;
+        width: 500px;
+
+    }
+    
+}
+
+
+@media (max-width:768px) {
+    .box1{
+        position:absolute;
+        left:auto;
+        width: 300px;
+        font-size: 10px;
+    }
+    .heading{
+        font-size: 8px;
+    }
+    .btn{
+        font-size: 6px;
+    }
+}
+
+
+.para{
+    z-index: 999999;
+    margin-top: 200px;
+}
